@@ -9,6 +9,7 @@
 --
 hl.on("hyprland.start", function ()
     hl.exec_cmd("awww-daemon & waybar")
+    hl.exec_cmd("hypridle")
     hl.exec_cmd("dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP=Hyprland")
     hl.exec_cmd("exec-once = gnome-keyring-daemon --start --components=secrets")
 end)

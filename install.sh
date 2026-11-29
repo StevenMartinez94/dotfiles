@@ -78,7 +78,7 @@ install_yay_packages() {
     log info "Installing AUR packages with yay..."
     yay -Syuu --noconfirm
     yay -S --needed --noconfirm \
-        speedtest-cli fastfetch nerdfetch unzip gcc hyprland kitty yazi zsh \
+        speedtest-cli fastfetch nerdfetch unzip gcc hyprland kitty yazi zsh openrgb cpu-x  \
         bluez bluez-utils bpytop tree swaync qt5-wayland qt6-wayland visual-studio-code-bin linear-desktop-bin \
         less brightnessctl pavucontrol pacman-contrib awww udiskie matugen-bin ak820 python-pip python-pipenv \
         xdg-desktop-portal-hyprland xdg-desktop-portal-gtk obs-studio noto-fonts noto-fonts-cjk \

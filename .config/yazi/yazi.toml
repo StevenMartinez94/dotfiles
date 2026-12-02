@@ -1,0 +1,17 @@
+[opener]
+edit = [
+	{ run = "nvim %s", block = true, for = "unix" },
+]
+open = [
+	{ run = "google-chrome-stable %s", orphan = true, for = "unix" },
+]
+
+[open]
+rules = [
+	{ mime = "text/*", use = "edit" },
+	{ url = "*.json", use = "edit" },
+	{ mime = "image/*", use = "open" },
+	{ mime = "application/pdf", use = "open" },
+	{ mime = "audio/*", use = "open" },
+	{ mime = "video/*", use = "open" },
+]

@@ -108,4 +108,4 @@ Creates standard user directories:
 - Clean shell configuration
 - Consistent theme across applications
 - Wayland compatibility
-- Automatic screen locking after 10 minutes of inactivity
+- Automatic screen locking and suspend after 10 minutes of inactivity

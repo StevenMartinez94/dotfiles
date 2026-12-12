@@ -51,7 +51,7 @@
   },
   "custom/backlight": {
     "exec": "brightnessctl -m | awk -F, '$2 == \"backlight\" { print $4 \" 󰛩\"; exit }'",
-    "exec-if": "find /sys/class/backlight -mindepth 1 -maxdepth 1 -type d -print -quit | grep -q .",
+    "exec-if": "hostnamectl chassis 2>/dev/null | grep -Eq '^(laptop|notebook|convertible)$'",
     "interval": 2,
     "on-scroll-up": "brightnessctl set 5%+",
     "on-scroll-down": "brightnessctl set 5%-",
